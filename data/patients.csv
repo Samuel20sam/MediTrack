@@ -1,0 +1,7 @@
+id,name,age,phone,email,insurancePolicy,allergies,contactName,contactRelation,contactPhone
+1001,Priya Sharma,29,9876543210,priya.sharma@example.com,,Penicillin,Ravi Sharma,Brother,9876500001
+1002,Rahul Verma,67,9876543211,,,,,,
+1003,Arjun Das,41,9876543212,,POL-12345,,,,
+1004,Meera Joshi,8,9876543213,,,,Sunita Joshi,Mother,9876500002
+1005,Neha Gupta,34,9876543214,neha.gupta@example.com,,Dust;Pollen,,,
+1006,Sanjay Patel,72,9876543215,,STAR-4455,,,,
