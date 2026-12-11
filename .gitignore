@@ -1,0 +1,14 @@
+# Compiled classes
+out/
+*.class
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+
+# Java serialization snapshot written by the app (binary)
+*.ser
+
+# Windows compile helper (see README)
+sources.txt
