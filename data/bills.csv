@@ -1,0 +1,4 @@
+id,appointmentId,billingPlan,issuedAt,paid
+9001,5001,STANDARD,2026-12-11 15:08,true
+9002,5002,SENIOR_CITIZEN,2026-12-11 15:08,false
+9003,5003,INSURANCE,2026-12-11 15:08,true

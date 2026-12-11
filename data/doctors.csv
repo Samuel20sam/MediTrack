@@ -1,0 +1,9 @@
+id,name,age,phone,email,specialization,consultationFee,yearsOfExperience,available
+101,Vikram Mehta,48,9811111111,vikram.mehta@meditrack.in,CARDIOLOGY,1200.0,20,true
+102,Asha Nair,35,9822222222,asha.nair@meditrack.in,GENERAL_MEDICINE,500.0,8,true
+103,Kiran Rao,40,9833333333,,PEDIATRICS,700.0,12,true
+104,Sneha Kulkarni,38,9844444441,,DERMATOLOGY,800.0,10,true
+105,Arvind Menon,52,9855555551,arvind.menon@meditrack.in,ORTHOPEDICS,1000.0,25,true
+106,Farah Khan,44,9866666661,,NEUROLOGY,1100.0,15,true
+107,Rohan Pillai,33,9877777771,,ENT,600.0,6,true
+108,Deepa Iyer,46,9888888881,,GASTROENTEROLOGY,900.0,18,true
